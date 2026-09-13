@@ -118,3 +118,30 @@ Example category listing
 
 ## Future
 Community contributions, resource ratings, learning paths
+
+## Overview
+Curated list of awesome embedded systems resources
+
+## Features
+Boards, RTOS, protocols, tools, books, courses, project ideas for all levels
+
+## Architecture
+Organized by category with curated links
+
+## Tech Stack
+Markdown
+
+## How It Works
+Browse categories, find resources, follow links
+
+## Installation
+Star and bookmark this repo
+
+## Usage
+Browse by category, find resources for your skill level
+
+## Screenshots
+Example category listing
+
+## Future
+Community contributions, resource ratings, learning paths
