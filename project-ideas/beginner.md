@@ -15,3 +15,4 @@
 13. Piano Keyboard with Buzzer
 14. Line Follower Robot
 15. Simple Alarm System
+16. Tabletop Robot-Arm Task ([BotsTest](https://botstest.com/) [project roadmap](https://botstest.com/roadmaps/learn/first-tabletop-arm/))
